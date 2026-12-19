@@ -1,6 +1,6 @@
 # Regulated Data Platform & Cross-Account Analytics Mesh
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Share data across accounts under encryption, audit and residency rules: a policy-alignment checker, schema-drift gate and compaction planner.
 
